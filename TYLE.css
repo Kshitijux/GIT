@@ -1,0 +1,141 @@
+
+    *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+    
+    
+    .demo{
+            border: 1px dashed#ccc;
+            padding: 12px;
+            margin: 12px 0;
+            min-height: 120px;
+
+        }
+         .box{
+margin-left: 30vh;
+margin-top: 2vh;
+            padding: 1rem;
+            border: solid;
+            background: wheat;
+            transition: all .5s, transform ease-in-out .5s;
+            position: fixed;
+            display: flex;
+            inline-size: 100%;
+            border-radius: 1rem;
+             display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            align-content: center;
+        width: 60%;
+        font-size: 14px;
+
+        }
+
+        .box:hover{
+            transform: scale(1.05);
+
+        }
+        .anchor{
+           
+        color: #8ecae6;
+        text-decoration: none;
+transition: 0.5s , transform 0.8s ;
+        }
+.anchor:hover{
+    transform: scale(1.05);
+    color: antiquewhite;
+}
+
+.portfolio{
+    height: 40px;
+    width: 190px;
+    font-family: ;
+    display: block;
+}
+
+body{
+    margin: 0;
+
+    background-image: url(Untitled\ design\ \(1\).png)
+    ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+.bg{
+    margin-left: 90%;
+}
+.home{
+    position: absolute;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 12px;
+    margin: 10px 0;
+    height: 50vh;
+    width: 70vh;
+    gap: 10px;
+    justify-content: space-between;
+    
+}
+.description{
+
+    padding-left: 50px;
+}
+.description h1{
+    font-family: sans-serif;
+    font-size: 40px;
+    color: rgba(5, 23, 35, 0.742);
+}
+.description p{
+    font-size: 17px;
+    color: rgba(0, 0, 0, 0.518);
+}
+.img{
+   
+
+}
+.img img{
+height: 40vh;
+width: 40vh;
+float: right;
+margin-right: 40%;
+margin-top: 8%;
+object-fit: cover;
+
+}
+
+.icon{
+    display: flex;
+    float: right;
+    
+    flex-direction: column;
+justify-content: flex-end;
+align-items: flex-end;
+margin: 10px 0;
+transition: all 0.3s , transform 0.5s ease;
+}
+
+.icon:hover{
+    transform: scale(1.2) ;
+}
+.footer p{
+   padding: 2rem;
+            border: 2px solid;
+            background: rgb(176, 170, 170);
+    margin-top: 32%
+    ;
+    text-align: center;
+    position: fixed;
+    inline-size: 100%;
+    color: rgba(3, 35, 24, 0.683);
+    gap: 2px;
+}
+.footer a{
+    text-decoration: none;
+    color: rgb(98, 120, 107);}
+
+}

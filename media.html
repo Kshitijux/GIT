@@ -1,0 +1,201 @@
+ <!-- ranges of screen small (phones) 0- 600px
+  
+ 600px< devices (potrait mode) large phone /tablet
+
+ large tablet (768px)
+
+large(laptop) 992px-- ~
+extra large screeen size tv screens( 1200px)
+ -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>MEDIA QUERRY</title>
+
+<style>
+
+/* red - {0-600px}
+ */ 
+ /* blue - (600 -768 px) *
+/
+/* green - 768 and more */
+
+
+/* @media only screen and (max-width: 600px) {
+  body {
+    background: red;
+  }
+}
+@media only screen and (min-width: 600px) {
+  body {
+    background: blue;
+  }
+}
+@media only screen and (min-width: 768px) {
+  body {
+    background: green;
+  }
+}
+@media only screen and (min-width: 800px) {
+  body {
+    background: yellow ;
+  }
+} */
+
+ .container{
+display: grid;
+grid-template-areas: 'header header header header header header ' , 'leftbar maincontent maincontent maincontent maincontent rightbar'
+'footer footer footer footer footer footer' ;
+
+ }
+.DIV1{
+    grid-area: header;
+    ;
+}
+.DIV2{
+    grid-area: leftbar;
+    ;
+}
+.div3{
+    grid-area: maincontent;
+    ;
+}
+.div4{
+    grid-area: rightbar
+}
+,.div4 > h1{
+    font-size: 20px;
+
+}
+.div4 li{
+
+    padding: 5px;
+    margin-bottom: 5px;
+
+}
+.div5{
+    grid-area: footer;
+    text-align: center;
+    color: black;
+
+}
+
+@media only screen and ( max-width 600px )
+
+{
+    .DIV1{ grid-area:  1/ span 6;
+
+}
+.DIV2{ grid-area:  2/ span 6;
+
+}
+    
+.div3{
+    grid-area: 3 / span 6;
+}
+
+.div4{
+    grid-area: 4/ span 6 ;
+}
+
+.div5{
+    grid-area: 5/ span 6 ;
+}
+
+}
+
+@media only screen and ( min-width 600px )
+
+{
+    .DIV1{ grid-area:  1/ span 6;
+
+}
+.DIV2{ grid-area:  1/ span 6;
+
+}
+    
+.div3{
+    grid-area: 2 / span 5;
+}
+
+.div4{
+    grid-area: 3 / span 6 ;
+}
+
+.div5{
+    grid-area: 4 / span 6 ;
+}
+
+}
+
+
+@media only screen and (min-width: 800px){
+    .DIV1{
+        grid-area: 1/ span 6;
+        text-align: center;
+    }
+}
+@media only screen and (min-width: 800px){
+    .DIV2{
+        grid-area: 2/ span 1;
+        text-align: center;
+    }
+}
+@media only screen and (max-width: 800px){
+    .div3{
+        grid-area: 2/ span 4;
+        text-align: center;
+    }
+}
+@media only screen and (max-width: 680px){
+    .div4{
+        grid-area: 2/ span 1;
+        text-align: center;
+    }
+}
+@media only screen and (max-width: 680px){
+    .div5{
+        grid-area: 1/ span 3;
+        text-align: center;
+    }
+}
+
+
+</style>
+
+</head>
+<body>
+    <div class="container">
+    <div class="DIV1">
+      <h1>HEADER</h1>
+    </div>
+    <div class="DIV2">
+<ul>
+    <li>item  1</li>
+    <li>item 2</li>
+    <li>item 3</li>
+</ul>
+    </div>
+    <div class="div3">
+<h2> CONTENT HEADING</h2>
+<p> hsia kahd kho sbi because it can  not uebb  s,ajsso kjjp  nsbddj</p>
+
+    </div>
+    <div class="div4">
+        <H1>RIGHHT HEADING</H1>
+        <UL>
+        <LI>RIGHT ITEM 1</LI>
+        <li>RIGHT ITEM 2</li>
+        <li>RIGHT ITEM 3</li>
+        </UL>
+    </div>
+    <div class="div5">
+        <p> hsia kahd kho sbi because it can  not uebb  s,ajsso kjjp  nsbddj</p>
+    </div>
+
+    </div>
+
+</body>
+</html>
